@@ -20,7 +20,7 @@ Made by me, for Hack Club Half Life
 |18650 Battery & Battery holder|Only necessary if you plan on using a battery to power it. You can use the usb port to power it instead. *More details abt holder below|
 |Eink Display|Pcb is assuming a WeAct 2.9"|
 |BME280|Pcb is assuming a 6 pin bme, but you could get away with a 4 pin, utilizing the 4 leftmost holes|
-|Any 2 buttons|Pcb is assuming a 5 pin mx cherry compatible keyboard switch|
+|Any 2 buttons|Pcb is assuming a 5 pin mx cherry compatible keyboard switch and keycaps|
 
 *If you want to use a battery, either use a normal battery holder and an 1N4007 diode to slightly lower the voltage(needed bc full battery outputs more than 3.6v), or a dedicated module that controls 3v3 output ([example](https://www.aliexpress.com/item/1005006351276180.html?spm=a2g0o.detail.0.0.2164unO6unO65w&mp=1&pdp_npi=6%40dis%21CAD%21CAD+4.67%21CAD+4.67%21%21CAD+4.67%21%21%21%4021030f8317938421479141980e0f47%2112000046129008872%21ct%21CA%216330886401%21%211%210%21)). Alternatively, you can use another battery source that consistantly outputs ~3.3v
 
