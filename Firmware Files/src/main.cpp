@@ -264,6 +264,7 @@ void setup() {
         else {
           centerText(parseCode.c_str());
           delay(15000);
+            http.end();
           localyn = true;
           esp_restart();
         }
@@ -272,6 +273,7 @@ void setup() {
         centerText("Server Connection Failed D:");
         delay(15000);
         localyn = true;
+          http.end();
         esp_restart();
       }
     }
